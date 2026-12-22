@@ -28,6 +28,8 @@ setup(
             'hello = my_first_pkg.hello_node:main',
             'talker = my_first_pkg.talker_node:main',
             'listener = my_first_pkg.listener_node:main',
+            'virtual_sensor = my_first_pkg.virtual_sensor_node:main',
+            'obstacle_avoid = my_first_pkg.obstacle_avoid_node:main',
         ],
     },
 )
